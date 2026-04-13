@@ -1,0 +1,15 @@
+experiment,network,total_activated_nodes,spread_rate,avg_path_length,steps_to_50pct
+1_baseline,hierarchical,32,0.64,2.84,5
+1_baseline,distributed,52,1.04,3.33,7
+2_decay_0.1,hierarchical,32,0.64,2.84,4
+2_decay_0.1,distributed,52,1.04,3.33,6
+2_decay_0.3,hierarchical,32,0.64,2.84,5
+2_decay_0.3,distributed,52,1.04,3.33,7
+2_decay_0.5,hierarchical,5,0.1,1.0,Not reached
+2_decay_0.5,distributed,52,1.04,3.33,11
+3_source_hub,hierarchical,32,0.64,2.84,5
+3_source_mid,hierarchical,32,0.64,3.29,5
+3_source_leaf,hierarchical,32,0.64,5.1,10
+3_source_hub,distributed,52,1.04,3.33,7
+3_source_mid,distributed,52,1.04,4.22,9
+3_source_leaf,distributed,52,1.04,4.25,9
